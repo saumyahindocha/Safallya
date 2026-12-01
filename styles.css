@@ -151,6 +151,7 @@ ul{margin:0;padding:0;list-style:none}
 .result-hero .r-pct{font-size:clamp(84px,10vw,144px);color:var(--gold)}
 .result-hero .r-name{font-family:var(--font-display);font-weight:800;font-size:clamp(28px,2.6vw,38px);margin-top:14px}
 .result-hero .r-note{color:var(--muted-light)}
+.r-photo{position:absolute;z-index:1;top:30px;right:30px;width:clamp(96px,11vw,150px);height:clamp(96px,11vw,150px);border-radius:50%;object-fit:cover;border:4px solid var(--gold);box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .r-rank{position:absolute;top:28px;left:36px;font-size:13px;font-weight:800;letter-spacing:.2em;color:var(--navy);background:var(--gold);border-radius:999px;padding:6px 14px}
 .panel-foot{margin-top:24px;font-size:16px;font-weight:600;color:var(--muted)}
 
@@ -325,6 +326,7 @@ ul{margin:0;padding:0;list-style:none}
   .result-hero .r-pct{font-size:76px}
   .result-hero .r-name{font-size:26px;margin-top:8px}
   .r-rank{top:18px;left:20px}
+  .r-photo{top:16px;right:16px;width:92px;height:92px;border-width:3px}
   .marathi-grid{gap:36px}
   .mini-stats{gap:10px;margin-top:26px}
   .mini-stats div{flex:1 1 130px;padding:14px 16px;font-size:13.5px}
