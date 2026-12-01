@@ -359,6 +359,15 @@ ul{margin:0;padding:0;list-style:none}
   .footer-inner{flex-direction:column;align-items:flex-start;gap:14px}
 }
 
+/* ===== Boards ===== */
+.boards{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.boards li{display:flex;flex-direction:column;gap:2px;background:var(--navy);color:var(--white);border-radius:var(--radius);padding:14px 22px;font-family:var(--font-display);font-weight:800;font-size:22px;line-height:1.15}
+.boards li span{font-family:var(--font-body);font-weight:600;font-size:13px;color:var(--gold);letter-spacing:.02em}
+.board-new{position:relative;background:var(--gold) !important;color:var(--navy) !important}
+.board-new span{color:var(--navy) !important}
+.board-new::after{content:"NEW";position:absolute;top:-10px;right:-8px;background:#B42318;color:#FFFFFF;font-family:var(--font-body);font-size:11px;font-weight:800;letter-spacing:.1em;border-radius:999px;padding:3px 9px}
+@media (max-width:600px){.boards{gap:8px;margin-top:20px}.boards li{padding:10px 16px;font-size:18px}}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .marquee-track{animation:none}
