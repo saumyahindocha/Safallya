@@ -180,6 +180,9 @@ ul{margin:0;padding:0;list-style:none}
 .subject-chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
 .subject-chips li{font-family:var(--font-display);font-weight:800;font-size:20px;padding:12px 24px;border-radius:999px;border:2px solid var(--navy);background:transparent}
 
+.course-extra{margin-top:28px;max-width:760px;font-size:15.5px;line-height:1.6;color:var(--muted)}
+.course-extra b{color:var(--ink)}
+
 /* ===== Why ===== */
 .why{background:var(--white);padding:100px 0}
 .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
@@ -189,7 +192,8 @@ ul{margin:0;padding:0;list-style:none}
 
 /* ===== Faculty ===== */
 .faculty{background:var(--ivory)}
-.faculty-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.faculty-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.faculty-grid .teacher h3{font-size:22px}
 .teacher{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s}
 .teacher:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
 .t-photo{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 20%}
